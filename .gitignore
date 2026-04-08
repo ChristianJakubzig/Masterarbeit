@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Claude Code
+.claude/
+
+# data
+data/**
+!data/raw/
+!data/raw/.gitkeep
+!data/downloads/
+!data/downloads/.gitkeep
+!data/output/
+!data/output/.gitkeep
+!data/images/
+!data/images/.gitkeep
